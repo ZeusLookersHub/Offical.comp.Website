@@ -55,7 +55,9 @@ export function createEngineClient(getClient: () => Promise<Client>) {
     track: async (event: EngineEvent, blueprintId: string, extra: { sessionId?: string; slot?: string; meta?: Record<string, string | number | boolean> } = {}) => {
       try {
         const client = await getClient();
-        await client.from('lookers_engine_events').insert({ event, blueprint_id: blueprintId, session_id: extra.sessionId ?? null, slot: extra.slot ?? null, meta: extra.meta ?? {} });
+        const { error } = await client.from('lookers_engine_events').insert({ event, blueprint_id: blueprintId, session_id: extra.sessionId ?? null, slot: extra.slot ?? null, meta: extra.meta ?? {} });
+        // Never breaks the chat, but never fails silently either: this table is the learning data.
+        if (error) console.warn('[lookers] event not saved', event, error.code);
       } catch { /* analytics must never break the chat */ }
     },
   };
