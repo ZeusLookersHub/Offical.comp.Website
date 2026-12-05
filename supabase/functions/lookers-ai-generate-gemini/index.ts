@@ -55,6 +55,7 @@ class GeminiAdapter implements AIProvider {
     let response!: Response;
     const candidates = [this.modelId, "gemini-flash-latest", "gemini-2.5-flash", "gemini-2.0-flash", "gemini-flash-lite-latest"].filter((m, i, a) => a.indexOf(m) === i);
     for (const model of candidates) {
+     try {
      for (let attempt = 0; ; attempt += 1) {
       response = await fetch(
         "https://generativelanguage.googleapis.com/v1beta/models/" + model + ":generateContent",
@@ -68,15 +69,16 @@ class GeminiAdapter implements AIProvider {
             contents: [{ role: "user", parts: [{ text: request.input }] }],
             generationConfig: { temperature: 0.2, responseMimeType: "application/json" },
           }),
-          signal: AbortSignal.timeout(45000),
+          signal: AbortSignal.timeout(9000),
         },
       );
-      if (response.status !== 429 || attempt > 0) break;
+      if (response.status !== 429 && response.status !== 503 || attempt > 0) break;
       await new Promise((resolve) => setTimeout(resolve, 1000));
      }
-     if (response.status !== 404 && response.status !== 400) break;
+     } catch (e) { console.error("model_fail", model, String(e)); response = new Response(null, { status: 504 }); }
+     if (![400, 404, 429, 500, 503, 504].includes(response.status)) break;
     }
-    if (!response.ok) throw new ProviderRequestError(response.status);
+    if (!response.ok) { const b = await response.text().catch(() => ""); console.error("prov", response.status, b.slice(0,200)); throw new ProviderRequestError(response.status, b.slice(0, 160)); }
 
     const payload = await response.json();
     const raw = payload?.candidates?.[0]?.content?.parts?.map((p: { text?: string }) => p.text ?? "").join("");
@@ -104,7 +106,7 @@ class GeminiAdapter implements AIProvider {
 }
 
 class ProviderRequestError extends Error {
-  constructor(readonly status: number) {
+  constructor(readonly status: number, readonly detail = "") {
     super("provider_request_failed");
   }
 }
@@ -200,11 +202,11 @@ Deno.serve(async (req: Request) => {
     }, 200, origin);
   } catch (error) {
     if (error instanceof ProviderRequestError) {
-      return json({ error: "provider_request_failed", providerStatus: error.status }, 502, origin);
+      return json({ error: "provider_request_failed", providerStatus: error.status, detail: error.detail }, 502, origin);
     }
     if (error instanceof Error && error.message === "provider_unavailable") {
       return json({ error: "provider_configuration_missing" }, 503, origin);
     }
-    return json({ error: "generation_failed" }, 502, origin);
+    console.error("gen_fail", String(error)); return json({ error: "generation_failed", detail: String(error).slice(0, 120) }, 502, origin);
   }
 });
