@@ -1,5 +1,5 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight, Camera, ShoppingBag, Briefcase, Clapperboard, Lightbulb, Palette, LayoutDashboard } from 'lucide-react';
+import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight, Camera, Package, Briefcase, Clapperboard, Lightbulb, Palette, LayoutGrid, PlayCircle } from 'lucide-react';
 import { useLanguage } from '../LanguageContext';
 import { usePromptShelf } from '../services/lookersPromptShelf';
 type TrendSectionId = string;
@@ -41,7 +41,7 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
   useEffect(()=>{const outside=(event:PointerEvent)=>{if(!root.current?.contains(event.target as Node))setOpenId(null);};document.addEventListener('pointerdown',outside);return()=>document.removeEventListener('pointerdown',outside);},[]);
   useEffect(()=>{setOpenId(null);},[lang]);
   useEffect(()=>{if(openId&&focusFirst.current){focusFirst.current=false;firstItem.current?.focus();}},[openId]);
-  const icons:Record<string,React.ReactNode>={photography:<Camera size={14}/>,video:<Video size={14}/>,product:<ShoppingBag size={14}/>,business:<Briefcase size={14}/>,motion:<Clapperboard size={14}/>,lighting:<Lightbulb size={14}/>,art:<Palette size={14}/>,design:<LayoutDashboard size={14}/>};
+  const icons:Record<string,React.ReactNode>={photography:<Camera size={16}/>,video:<Clapperboard size={16}/>,product:<Package size={16}/>,business:<Briefcase size={16}/>,motion:<PlayCircle size={16}/>,lighting:<Lightbulb size={16}/>,art:<Palette size={16}/>,design:<LayoutGrid size={16}/>};
   return <header ref={root} className="lai-trends-header" aria-label={t('Lookers AI navigation','تنقل Lookers AI')} onBlur={event=>{if(event.relatedTarget&&!event.currentTarget.contains(event.relatedTarget as Node))close();}} onKeyDown={event=>{if(event.key==='Escape'&&openId){event.preventDefault();const index=trendSections.findIndex(s=>s.id===openId);close();triggers.current[index]?.focus();}}}>
     <div className="lai-trends-topline" dir="ltr">
       <button type="button" className="lai-trends-library" aria-expanded={libraryOpen} onClick={()=>{close();onLibraryToggle();}}><BookOpen size={15} aria-hidden="true"/>{t('Prompt Library','مكتبة البرومبت')}</button>
@@ -49,7 +49,7 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
         {trendSections.map((section,index)=><button key={section.id} ref={el=>{triggers.current[index]=el;}} type="button" className="lai-trends-headline" aria-label={section.title[lang]} aria-expanded={openId===section.id} aria-controls={panelId} onClick={()=>openId===section.id?close():open(section.id)} onKeyDown={event=>{
           if(event.key==='ArrowDown'){event.preventDefault();if(openId===section.id)firstItem.current?.focus();else{focusFirst.current=true;open(section.id);}}
           if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();const offset=(event.key==='ArrowRight'?1:-1)*(ar?-1:1);triggers.current[(index+offset+trendSections.length)%trendSections.length]?.focus();}
-        }}><span className="lai-trends-icon" aria-hidden="true">{icons[section.id]||<Sparkles size={14}/>}</span><span className="lai-trends-label">{section.short[lang]}</span><ChevronDown size={11} aria-hidden="true" /></button>)}
+        }}><span className="lai-trends-icon" aria-hidden="true">{icons[section.id]||<Sparkles size={14}/>}</span><span className="lai-trends-label">{section.short[lang]}</span></button>)}
       </nav>
       <button type="button" className="lai-trends-tools" aria-expanded={toolsOpen} onClick={()=>{close();onToolsToggle();}}>{t('AI tools','أدوات AI')}</button>
     </div>

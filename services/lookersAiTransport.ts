@@ -5,6 +5,10 @@ import type { AgentAITransport } from './lookersAiAgentReasoner';
 // Public Supabase credentials, not a provider secret. Auth is anonymous in V1.
 const url = 'https://cdmthlmnuqcmarboaxfb.supabase.co';
 const publishableKey = 'sb_publishable_pvrQxH1MlficSSz6rIC39g___-r7Qbn';
+// The prompt-generation function (Gemini) lives in the lookershub-prompts project.
+const aiUrl = import.meta.env?.VITE_AI_SUPABASE_URL || 'https://jkjpnugdgjqfwwtfhvcs.supabase.co';
+const aiKey = import.meta.env?.VITE_AI_SUPABASE_KEY || 'sb_publishable_FpTBMa8X4t60dzXIjCuyZQ_iHlAmx6_';
+let aiClient: SupabaseClient | undefined;
 let client: SupabaseClient | undefined;
 export function createAnonymousAITransport(getClient: () => Pick<SupabaseClient, 'auth' | 'functions'> | Promise<Pick<SupabaseClient, 'auth' | 'functions'>>): AgentAITransport {
   return (body, parent) => bounded(async signal => {
@@ -24,11 +28,11 @@ export function createAnonymousAITransport(getClient: () => Pick<SupabaseClient,
 }, 20000, parent);
 }
 export const lookersAiTransport = createAnonymousAITransport(async () => {
-  if (!client) {
+  if (!aiClient) {
     const { createClient } = await import('@supabase/supabase-js');
-    client = createClient(url, publishableKey);
+    aiClient = createClient(aiUrl, aiKey);
   }
-  return client;
+  return aiClient;
 });
 
 /** Shared client with an anonymous session, for the mission engine and its learning events. */
