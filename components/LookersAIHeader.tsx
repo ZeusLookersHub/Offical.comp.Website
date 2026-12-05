@@ -1,5 +1,7 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight, Camera, Package, Briefcase, Clapperboard, Lightbulb, Palette, LayoutGrid, PlayCircle } from 'lucide-react';
+import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight, Camera, Package, Briefcase, Clapperboard, Lightbulb, Palette, LayoutGrid, PlayCircle, Search, ExternalLink } from 'lucide-react';
+import { toolNoteAr, capabilityAr } from '../data/promptShelfAr';
+import { toolsForPrompt } from '../data/promptToolDirectory';
 import { useLanguage } from '../LanguageContext';
 import { usePromptShelf } from '../services/lookersPromptShelf';
 type TrendSectionId = string;
@@ -31,13 +33,18 @@ interface Props { libraryOpen:boolean;onLibraryToggle:()=>void;toolsOpen:boolean
 export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,onToolsToggle,onUsePrompt}:Props) {
   const {lang}=useLanguage(),ar=lang==='ar';
   const t=(en:string,arabic:string)=>ar?arabic:en;
-  const root=useRef<HTMLElement>(null), triggers=useRef<(HTMLButtonElement|null)[]>([]), firstItem=useRef<HTMLButtonElement>(null),focusFirst=useRef(false);
-  const [openId,setOpenId]=useState<TrendSectionId|null>(null),[itemIndex,setItemIndex]=useState(0),[showPrompt,setShowPrompt]=useState(false),[clipboardStatus,setClipboardStatus]=useState('');
-  const [editablePrompt,setEditablePrompt]=useState('');
+  const toolsRef=useRef<HTMLDivElement>(null),root=useRef<HTMLElement>(null), triggers=useRef<(HTMLButtonElement|null)[]>([]), firstItem=useRef<HTMLButtonElement>(null),focusFirst=useRef(false);
+  const [openId,setOpenId]=useState<TrendSectionId|null>(null),[clipboardStatus,setClipboardStatus]=useState('');
+  const [query,setQuery]=useState(''),[selectedId,setSelectedId]=useState<string|null>(null),[showToolList,setShowToolList]=useState(false);
   const trendSections=usePromptShelf();
-  const panelId=useId(),activeSection=trendSections.find(s=>s.id===openId),activeItem=activeSection?.items[itemIndex];
+  const panelId=useId(),activeSection=trendSections.find(s=>s.id===openId);
+  const needle=query.trim().toLowerCase();
+  const visibleItems=(activeSection?.items||[]).filter(i=>!needle||`${i.title.en} ${i.title.ar} ${i.subcategory} ${i.tags.join(' ')} ${i.tools.join(' ')} ${i.prompt[lang]}`.toLowerCase().includes(needle));
+  const activeItem=visibleItems.find(i=>i.id===selectedId)||visibleItems[0];
+  const toolInfo=toolsForPrompt(activeItem?.category||'',activeItem?.tools||[]);
+  const pick=(item:{id:string})=>{setSelectedId(item.id);setShowToolList(false);setClipboardStatus('');};
   const close=()=>setOpenId(null);
-  const open=(id:TrendSectionId)=>{setItemIndex(0);setShowPrompt(false);setClipboardStatus('');setOpenId(id);const section=trendSections.find(s=>s.id===id);setEditablePrompt(section?.items[0]?.prompt[lang]||'');};
+  const open=(id:TrendSectionId)=>{setQuery('');setSelectedId(null);setShowToolList(false);setClipboardStatus('');setOpenId(id);};
   useEffect(()=>{const outside=(event:PointerEvent)=>{if(!root.current?.contains(event.target as Node))setOpenId(null);};document.addEventListener('pointerdown',outside);return()=>document.removeEventListener('pointerdown',outside);},[]);
   useEffect(()=>{setOpenId(null);},[lang]);
   useEffect(()=>{if(openId&&focusFirst.current){focusFirst.current=false;firstItem.current?.focus();}},[openId]);
@@ -54,29 +61,44 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
       <button type="button" className="lai-trends-tools" aria-expanded={toolsOpen} onClick={()=>{close();onToolsToggle();}}>{t('AI tools','أدوات AI')}</button>
     </div>
     <div id={panelId} className="lai-trends-popover" hidden={!activeSection}>
-      {activeSection&&activeItem&&<section className="lai-trends-panel" dir={ar?'rtl':'ltr'} aria-label={activeSection.title[lang]}>
+      {activeSection&&<section className="lai-trends-panel lai-shelf" dir={ar?'rtl':'ltr'} aria-label={activeSection.title[lang]}>
         <div className="lai-trends-panel-heading">
-          <div><span className="lai-trends-eyebrow">{t('LOOKERS AI / CURATED IDEAS','LOOKERS AI / أفكار مختارة')}</span><h2><Sparkles size={16}/>{activeSection.title[lang]}</h2></div>
+          <div><span className="lai-trends-eyebrow">{t('LOOKERS AI / PROMPT SHELF','LOOKERS AI / PROMPTS')}</span><h2><Sparkles size={16}/>{activeSection.title[lang]} <small>{activeSection.items.length}</small></h2></div>
           <button type="button" className="lai-trends-close" aria-label={t('Close','إغلاق')} onClick={close}><X size={17}/></button>
         </div>
-        <div className="lai-trends-card-grid">
-          {activeSection.items.map((item,index)=><article key={item.id} className="lai-trends-card">
-            <button ref={index===0?firstItem:undefined} type="button" className="lai-trends-art-button" onClick={()=>{setItemIndex(index);setEditablePrompt(item.prompt[lang]);setShowPrompt(true);}} aria-label={t('Edit prompt: ','تعديل البرومبت: ')+item.title[lang]}>
-              {item.image?<img className="lai-trend-art" src={item.image} alt={item.title[lang]} width={640} height={480} loading="lazy" decoding="async"/>:<TrendArtwork section={'image'} index={index} label={item.title[lang]}/>}
-            </button>
-            <div className="lai-trends-card-body"><h3>{item.title[lang]}</h3><p>{item.description[lang]}</p>
-              <div className="lai-trends-card-actions">
-                <button type="button" className="lai-trends-edit" onClick={()=>{setItemIndex(index);setEditablePrompt(item.prompt[lang]);setShowPrompt(true);}} aria-label={t('Edit ','تعديل ')+item.title[lang]}><Pencil size={14}/></button>
-                <button type="button" className="lai-trends-use" onClick={()=>{setItemIndex(index);setEditablePrompt(item.prompt[lang]);setShowPrompt(true);}}>{t('Edit & use in chat','عدّل واستخدم في الشات')}<ArrowRight size={14}/></button>
+        <div className="lai-shelf-body">
+          <div className="lai-shelf-list-wrap">
+            <label className="lai-shelf-search"><Search size={14} aria-hidden="true"/><input type="search" value={query} onChange={event=>setQuery(event.target.value)} placeholder={t('Search prompts, styles, tags…','ابحث في الـ prompts')} aria-label={t('Search prompts','ابحث في البرومبتات')}/></label>
+            <ul className="lai-shelf-list" role="listbox" aria-label={t('Prompts','البرومبتات')}>
+              {visibleItems.map((item,index)=><li key={item.id}><button ref={index===0?firstItem:undefined} type="button" role="option" aria-selected={activeItem?.id===item.id} className="lai-shelf-row" onClick={()=>pick(item)}>
+                {item.image?<img src={item.image} alt="" width={96} height={72} loading="lazy" decoding="async"/>:<span className="lai-shelf-noimg"><Image size={16}/></span>}
+                <span className="lai-shelf-row-text"><strong>{item.title[lang]}</strong><em>{ar?item.subcategoryAr:item.subcategory}</em></span>
+              </button></li>)}
+              {visibleItems.length===0&&<li className="lai-shelf-empty">{t('No prompts match your search.','مفيش برومبت مطابق للبحث.')}</li>}
+            </ul>
+          </div>
+          <div className="lai-shelf-detail" aria-live="polite">
+            {activeItem?<article>
+              {activeItem.image&&<img className="lai-shelf-hero" src={activeItem.image} alt={activeItem.title[lang]} width={640} height={480} decoding="async"/>}
+              {activeItem.image&&activeItem.credit&&<p className="lai-shelf-credit">{activeItem.credit}{activeItem.license?` · ${activeItem.license}`:''}{activeItem.source&&<> · <a href={activeItem.source} target="_blank" rel="noopener noreferrer">{t('source','المصدر')}</a></>}</p>}
+              <h3>{activeItem.title[lang]}</h3>
+              <p className="lai-shelf-sub">{ar?activeItem.subcategoryAr:activeItem.subcategory}</p>
+              {activeItem.tags.length>0&&<ul className="lai-shelf-tags">{activeItem.tags.map(tag=><li key={tag}>{tag}</li>)}</ul>}
+              <pre className="lai-shelf-prompt" dir="ltr">{activeItem.prompt[lang]}</pre>
+              <div className="lai-shelf-actions">
+                {toolInfo.recommended[0]&&<a className="lai-shelf-btn lai-shelf-btn-primary" href={toolInfo.recommended[0].url} target="_blank" rel="noopener noreferrer">{t('Open in tool','افتح في الأداة')}<ExternalLink size={14}/></a>}
+                <button type="button" className="lai-shelf-btn" onClick={()=>{onUsePrompt(activeItem.prompt[lang],activeItem.title[lang]);close();}}>{t('Use in chat','استخدمه في الشات')}<ArrowRight size={14}/></button>
+                <button type="button" className="lai-shelf-btn" aria-expanded={showToolList} onClick={()=>{setShowToolList(v=>!v);setTimeout(()=>toolsRef.current?.scrollIntoView({block:'nearest',behavior:'smooth'}),60);}}>{t('Tools','الأدوات')}<ChevronDown size={14}/></button>
+                <button type="button" className="lai-shelf-btn lai-shelf-btn-ghost" onClick={async()=>{try{await navigator.clipboard.writeText(activeItem.prompt[lang]);setClipboardStatus(t('Copied','تم النسخ'));}catch{setClipboardStatus(t('Copy manually','انسخ يدويًا'));}}}><Clipboard size={14}/>{t('Copy','نسخ')}</button>
+                <span role="status" className="lai-shelf-status">{clipboardStatus}</span>
               </div>
-            </div>
-          </article>)}
+              {showToolList&&<div className="lai-shelf-tools" ref={toolsRef}>
+                <p>{t(`Tools that can do ${toolInfo.capability} work`,`أدوات تنفع لشغل ${capabilityAr[toolInfo.capability]}`)}</p>
+                <ul>{[...toolInfo.recommended.map(x=>({x,rec:true})),...toolInfo.more.map(x=>({x,rec:false}))].map(({x,rec})=><li key={x.url}><a href={x.url} target="_blank" rel="noopener noreferrer"><span><strong>{x.name}</strong>{rec&&<b className="lai-shelf-rec">{t('Recommended','موصى بها')}</b>}{x.google&&<b className="lai-shelf-rec lai-shelf-google">Google</b>}</span><em>{ar?(toolNoteAr[x.note]||x.note):x.note}</em><ExternalLink size={13}/></a></li>)}</ul>
+              </div>}
+            </article>:<p className="lai-shelf-empty">{t('Pick a prompt to see it here.','اختار برومبت يظهر هنا.')}</p>}
+          </div>
         </div>
-        {showPrompt&&<div className="lai-trends-editor" id={`${panelId}-prompt`}>
-          <div className="lai-trends-editor-heading"><label htmlFor={`${panelId}-editor`}>{t('Edit before opening chat: ','عدّل قبل فتح الشات: ')}{activeItem.title[lang]}</label><button type="button" onClick={()=>setShowPrompt(false)} aria-label={t('Close editor','إغلاق المحرر')}><X size={15}/></button></div>
-          <textarea id={`${panelId}-editor`} value={editablePrompt} onChange={event=>setEditablePrompt(event.target.value)} rows={3} maxLength={5000}/>
-          <div className="lai-trends-editor-actions"><button type="button" disabled={!editablePrompt.trim()} onClick={()=>{onUsePrompt(editablePrompt,activeItem.title[lang]);close();}}>{t('Continue in existing AI chat','تابع في شات الذكاء الاصطناعي')}<ArrowRight size={14}/></button><button type="button" onClick={async()=>{try{await navigator.clipboard.writeText(editablePrompt);setClipboardStatus(t('Copied','تم النسخ'));}catch{setClipboardStatus(t('Copy manually','انسخ يدويًا'));}}}><Clipboard size={14}/>{t('Copy','نسخ')}</button><span role="status">{clipboardStatus}</span></div>
-        </div>}
       </section>}
     </div>
   </header>;
