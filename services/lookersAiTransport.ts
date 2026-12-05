@@ -39,7 +39,7 @@ export const lookersAiTransport = createAnonymousAITransport(async () => {
 export async function getAnonymousSupabase(): Promise<SupabaseClient> {
   if (!client) {
     const { createClient } = await import('@supabase/supabase-js');
-    client = createClient(url, publishableKey);
+    client = createClient(aiUrl, aiKey);
   }
   const { data } = await client.auth.getSession();
   if (!data.session) {
