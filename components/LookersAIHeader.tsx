@@ -1,10 +1,11 @@
 import React, { useEffect, useId, useRef, useState } from 'react';
-import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight } from 'lucide-react';
+import { ChevronDown, Clipboard, X, Image, Video, Share2, Sparkles, Compass, BookOpen, Pencil, ArrowRight, Camera, ShoppingBag, Briefcase, Clapperboard, Lightbulb, Palette, LayoutDashboard } from 'lucide-react';
 import { useLanguage } from '../LanguageContext';
-import { trendSections, type TrendSectionId } from '../data/lookersAiTrends';
+import { usePromptShelf } from '../services/lookersPromptShelf';
+type TrendSectionId = string;
 import './LookersAIHeader.css';
 
-function TrendArtwork({ section, index, label }: { section: TrendSectionId; index: number; label: string }) {
+function TrendArtwork({ section, index, label }: { section: string; index: number; label: string }) {
   const gradient = `trend-art-${useId().replace(/:/g, '')}`;
   return <svg className="lai-trend-art" viewBox="0 0 480 240" role="img" aria-label={label}>
     <defs><linearGradient id={gradient} x1="0" y1="0" x2="1" y2="1"><stop stopColor={index === 1 ? '#79cdd3' : '#b8a7e8'} /><stop offset="1" stopColor={index === 2 ? '#e6c15a' : '#34304e'} /></linearGradient></defs>
@@ -33,13 +34,14 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
   const root=useRef<HTMLElement>(null), triggers=useRef<(HTMLButtonElement|null)[]>([]), firstItem=useRef<HTMLButtonElement>(null),focusFirst=useRef(false);
   const [openId,setOpenId]=useState<TrendSectionId|null>(null),[itemIndex,setItemIndex]=useState(0),[showPrompt,setShowPrompt]=useState(false),[clipboardStatus,setClipboardStatus]=useState('');
   const [editablePrompt,setEditablePrompt]=useState('');
+  const trendSections=usePromptShelf();
   const panelId=useId(),activeSection=trendSections.find(s=>s.id===openId),activeItem=activeSection?.items[itemIndex];
   const close=()=>setOpenId(null);
   const open=(id:TrendSectionId)=>{setItemIndex(0);setShowPrompt(false);setClipboardStatus('');setOpenId(id);const section=trendSections.find(s=>s.id===id);setEditablePrompt(section?.items[0]?.prompt[lang]||'');};
   useEffect(()=>{const outside=(event:PointerEvent)=>{if(!root.current?.contains(event.target as Node))setOpenId(null);};document.addEventListener('pointerdown',outside);return()=>document.removeEventListener('pointerdown',outside);},[]);
   useEffect(()=>{setOpenId(null);},[lang]);
   useEffect(()=>{if(openId&&focusFirst.current){focusFirst.current=false;firstItem.current?.focus();}},[openId]);
-  const short:Record<TrendSectionId,string[]>={image:['Images','صور AI'],video:['Videos','فيديو AI'],social:['Social','سوشيال'],prompt:['Prompts','برومبت'],creative:['Explore','تجارب']};
+  const icons:Record<string,React.ReactNode>={photography:<Camera size={14}/>,video:<Video size={14}/>,product:<ShoppingBag size={14}/>,business:<Briefcase size={14}/>,motion:<Clapperboard size={14}/>,lighting:<Lightbulb size={14}/>,art:<Palette size={14}/>,design:<LayoutDashboard size={14}/>};
   return <header ref={root} className="lai-trends-header" aria-label={t('Lookers AI navigation','تنقل Lookers AI')} onBlur={event=>{if(event.relatedTarget&&!event.currentTarget.contains(event.relatedTarget as Node))close();}} onKeyDown={event=>{if(event.key==='Escape'&&openId){event.preventDefault();const index=trendSections.findIndex(s=>s.id===openId);close();triggers.current[index]?.focus();}}}>
     <div className="lai-trends-topline" dir="ltr">
       <button type="button" className="lai-trends-library" aria-expanded={libraryOpen} onClick={()=>{close();onLibraryToggle();}}><BookOpen size={15} aria-hidden="true"/>{t('Prompt Library','مكتبة البرومبت')}</button>
@@ -47,7 +49,7 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
         {trendSections.map((section,index)=><button key={section.id} ref={el=>{triggers.current[index]=el;}} type="button" className="lai-trends-headline" aria-label={section.title[lang]} aria-expanded={openId===section.id} aria-controls={panelId} onClick={()=>openId===section.id?close():open(section.id)} onKeyDown={event=>{
           if(event.key==='ArrowDown'){event.preventDefault();if(openId===section.id)firstItem.current?.focus();else{focusFirst.current=true;open(section.id);}}
           if(event.key==='ArrowLeft'||event.key==='ArrowRight'){event.preventDefault();const offset=(event.key==='ArrowRight'?1:-1)*(ar?-1:1);triggers.current[(index+offset+trendSections.length)%trendSections.length]?.focus();}
-        }}><span className="lai-trends-icon" aria-hidden="true">{section.id === 'image' ? <Image size={14}/> : section.id === 'video' ? <Video size={14}/> : section.id === 'social' ? <Share2 size={14}/> : section.id === 'prompt' ? <Sparkles size={14}/> : <Compass size={14}/>}</span>{short[section.id][ar?1:0]}<ChevronDown size={11} aria-hidden="true" /></button>)}
+        }}><span className="lai-trends-icon" aria-hidden="true">{icons[section.id]||<Sparkles size={14}/>}</span><span className="lai-trends-label">{section.short[lang]}</span><ChevronDown size={11} aria-hidden="true" /></button>)}
       </nav>
       <button type="button" className="lai-trends-tools" aria-expanded={toolsOpen} onClick={()=>{close();onToolsToggle();}}>{t('AI tools','أدوات AI')}</button>
     </div>
@@ -60,7 +62,7 @@ export default function LookersAIHeader({libraryOpen,onLibraryToggle,toolsOpen,o
         <div className="lai-trends-card-grid">
           {activeSection.items.map((item,index)=><article key={item.id} className="lai-trends-card">
             <button ref={index===0?firstItem:undefined} type="button" className="lai-trends-art-button" onClick={()=>{setItemIndex(index);setEditablePrompt(item.prompt[lang]);setShowPrompt(true);}} aria-label={t('Edit prompt: ','تعديل البرومبت: ')+item.title[lang]}>
-              <TrendArtwork section={activeSection.id} index={index} label={item.title[lang]}/>
+              {item.image?<img className="lai-trend-art" src={item.image} alt={item.title[lang]} width={640} height={480} loading="lazy" decoding="async"/>:<TrendArtwork section={'image'} index={index} label={item.title[lang]}/>}
             </button>
             <div className="lai-trends-card-body"><h3>{item.title[lang]}</h3><p>{item.description[lang]}</p>
               <div className="lai-trends-card-actions">

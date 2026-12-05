@@ -97,3 +97,23 @@
 @media(max-width:730px){.lai-trends-header{width:calc(100% - 20px)}.lai-trends-topline{grid-template-columns:auto minmax(0,1fr) auto;padding:3px 6px}.lai-trends-nav{gap:2px}.lai-trends-header .lai-trends-headline{font-size:10px;padding:7px 4px}.lai-trends-library,.lai-trends-tools{font-size:9px!important;padding:5px 8px}}
 @media(max-width:560px){.lai-trends-header{max-width:calc(100% - 16px)}.lai-trends-topline{grid-template-columns:1fr 1fr}.lai-trends-nav{grid-column:1/-1;grid-row:2;justify-content:space-between}.lai-trends-header .lai-trends-headline{font-size:10px;min-height:32px}.lai-trends-card-grid{grid-template-columns:1fr;gap:8px}.lai-trends-card{display:grid;grid-template-columns:88px minmax(0,1fr)}.lai-trends-art-button .lai-trend-art{height:100%;min-height:92px}.lai-trends-card p{min-height:0;max-height:28px;margin-bottom:5px}.lai-trends-panel{padding:12px}.lai-trends-popover{width:100%}}
 @media(prefers-reduced-motion:reduce),(update:slow){.lai-trends-topline:before{animation:none}.lai-trends-panel{animation:none}.lai-trends-card *{transition:none!important}}
+
+/* Prompt shelf: 8 categories, 5 prompts each, lazy thumbnails */
+.lai-trends-header{max-width:1020px}
+.lai-trends-nav{gap:2px;flex-wrap:nowrap}
+.lai-trends-header .lai-trends-headline{padding:8px 6px;font-size:11.5px}
+.lai-trends-popover{width:min(100%,980px)}
+.lai-trends-card-grid{grid-template-columns:repeat(5,minmax(0,1fr));gap:10px}
+.lai-trends-art-button .lai-trend-art{height:auto;aspect-ratio:4/3;background:#0a1018}
+.lai-trends-card p{min-height:30px;max-height:30px}
+@media(max-width:900px){.lai-trends-card-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.lai-trends-label{display:none}.lai-trends-header .lai-trends-headline{padding:9px}}
+@media(max-width:560px){.lai-trends-card-grid{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:10px;padding-bottom:6px;-webkit-overflow-scrolling:touch}.lai-trends-card{flex:0 0 68%;scroll-snap-align:start}.lai-trends-nav{justify-content:space-between}.lai-trends-popover{width:100%}}
+.lai-trends-popover{left:0!important;right:0!important;inset-inline:0!important;margin-inline:auto;transform:none!important;width:min(100%,980px)!important}
+/* layout fixes: solid panel, phone toolbar on two rows */
+.lai-trends-header .lai-trends-panel{background:#0a0f1a!important;backdrop-filter:none!important;box-shadow:0 22px 60px #000c,0 0 0 1px #ffffff14!important}
+@media(max-width:560px){
+.lai-trends-header .lai-trends-topline{display:grid!important;grid-template-columns:1fr auto!important;grid-template-rows:auto auto!important;row-gap:6px!important;align-items:center}
+.lai-trends-header .lai-trends-library{grid-column:1!important;grid-row:1!important;justify-self:start}
+.lai-trends-header .lai-trends-tools{grid-column:2!important;grid-row:1!important;justify-self:end}
+.lai-trends-header .lai-trends-nav{grid-column:1/-1!important;grid-row:2!important;display:flex;justify-content:space-between;width:100%}
+}

@@ -1,0 +1,1127 @@
+[
+ {
+  "id": "PHOTOGRAPHY-001",
+  "category_slug": "photography",
+  "category_name": "Photography & Portraits",
+  "category_order": 1,
+  "sort_order": 1,
+  "title": "Editorial portrait: Core concept",
+  "subcategory": "Editorial portrait",
+  "prompt": "Create a editorial portrait featuring a young creative founder in a rain-soaked city at dusk. Creative direction: natural skin texture, authentic imperfections, editorial composition; composition: tight close-up; color palette: muted earth tones. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "editorial-portrait",
+   "photography",
+   "natural-skin-texture"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Photography",
+  "image_url": "/prompt-shelf/PHOTOGRAPHY-001.webp",
+  "image_credit": "exit78 - Fashion Editorial Portrait - Malik.",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/28826830@N00/54781783740"
+ },
+ {
+  "id": "PHOTOGRAPHY-002",
+  "category_slug": "photography",
+  "category_name": "Photography & Portraits",
+  "category_order": 1,
+  "sort_order": 2,
+  "title": "Flash snapshot: Core concept",
+  "subcategory": "Flash snapshot",
+  "prompt": "Create a flash snapshot featuring a ceramic perfume bottle against a deep charcoal backdrop. Creative direction: direct flash, hard shadows, candid framing; composition: wide establishing frame; color palette: electric cyan and magenta. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "flash-snapshot",
+   "photography",
+   "direct-flash"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Photography",
+  "image_url": "/prompt-shelf/PHOTOGRAPHY-002.webp",
+  "image_credit": "Sam Droege - field sparrow, foot_2015-04-27-07.48.43 ZS PMax",
+  "image_license": "pdm 1.0",
+  "image_source_url": "https://www.flickr.com/photos/54563451@N08/16668232253"
+ },
+ {
+  "id": "PHOTOGRAPHY-003",
+  "category_slug": "photography",
+  "category_name": "Photography & Portraits",
+  "category_order": 1,
+  "sort_order": 3,
+  "title": "Film noir: Core concept",
+  "subcategory": "Film noir",
+  "prompt": "Create a film noir featuring a translucent glass object inside a retro-futurist interior. Creative direction: dramatic chiaroscuro, deep blacks, selective highlights; composition: three-quarter angle; color palette: warm amber and cream. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "film-noir",
+   "photography",
+   "dramatic-chiaroscuro"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Photography",
+  "image_url": "/prompt-shelf/PHOTOGRAPHY-003.webp",
+  "image_credit": "totofffff - Joli couple, joli look",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/111074833@N04/21720611929"
+ },
+ {
+  "id": "PHOTOGRAPHY-004",
+  "category_slug": "photography",
+  "category_name": "Photography & Portraits",
+  "category_order": 1,
+  "sort_order": 4,
+  "title": "Street documentary: Core concept",
+  "subcategory": "Street documentary",
+  "prompt": "Create a street documentary featuring a futuristic electric vehicle in a warm desert environment. Creative direction: documentary realism, layered composition, decisive moment; composition: low-angle composition; color palette: monochrome graphite. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "street-documentary",
+   "photography",
+   "documentary-realism"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Photography",
+  "image_url": "/prompt-shelf/PHOTOGRAPHY-004.webp",
+  "image_credit": "Eric Seneca Kim - The City of Angels",
+  "image_license": "pdm",
+  "image_source_url": "https://www.flickr.com/photos/77356818@N00/22758959907"
+ },
+ {
+  "id": "PHOTOGRAPHY-005",
+  "category_slug": "photography",
+  "category_name": "Photography & Portraits",
+  "category_order": 1,
+  "sort_order": 5,
+  "title": "Macro texture: Core concept",
+  "subcategory": "Macro texture",
+  "prompt": "Create a macro texture featuring a street musician in an icy blue architectural space. Creative direction: extreme detail, shallow depth of field, tactile surface; composition: overhead composition; color palette: pastel mint and lavender. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "macro-texture",
+   "photography",
+   "extreme-detail"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Photography",
+  "image_url": "/prompt-shelf/PHOTOGRAPHY-005.webp",
+  "image_credit": "Sam Droege - Perilampid serc kristin, side_2021-07-08-12.02.32 ZS PMax UDR",
+  "image_license": "pdm",
+  "image_source_url": "https://www.flickr.com/photos/54563451@N08/51301875059"
+ },
+ {
+  "id": "VIDEO-001",
+  "category_slug": "video",
+  "category_name": "AI Video & Cinematic Scenes",
+  "category_order": 2,
+  "sort_order": 1,
+  "title": "Product reveal: Core concept",
+  "subcategory": "Product reveal",
+  "prompt": "Create a [5–10 second] cinematic video featuring a young creative founder in a rain-soaked city at dusk. Use controlled reveal with a moving light sweep; camera direction: tight close-up with controlled motion and clear visual continuity. Color grade: muted earth tones. Make the opening frame instantly readable, the movement purposeful, and the ending visually resolved. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "product-reveal",
+   "video",
+   "controlled-reveal-with-a-moving-light-sweep"
+  ],
+  "tools": [
+   "Kling",
+   "Runway",
+   "Sora",
+   "Veo"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Video",
+  "image_url": "/prompt-shelf/VIDEO-001.webp",
+  "image_credit": "Vetiver Aromatics - Perfume Bottles",
+  "image_license": "by-sa 2.0",
+  "image_source_url": "https://www.flickr.com/photos/64483003@N02/6782333397"
+ },
+ {
+  "id": "VIDEO-002",
+  "category_slug": "video",
+  "category_name": "AI Video & Cinematic Scenes",
+  "category_order": 2,
+  "sort_order": 2,
+  "title": "Match-cut transition: Core concept",
+  "subcategory": "Match-cut transition",
+  "prompt": "Create a [5–10 second] cinematic video featuring a ceramic perfume bottle against a deep charcoal backdrop. Use shape-aligned seamless transition between scenes; camera direction: wide establishing frame with controlled motion and clear visual continuity. Color grade: electric cyan and magenta. Make the opening frame instantly readable, the movement purposeful, and the ending visually resolved. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "match-cut-transition",
+   "video",
+   "shape-aligned-seamless-transition-between-scenes"
+  ],
+  "tools": [
+   "Kling",
+   "Runway",
+   "Sora",
+   "Veo"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Video",
+  "image_url": "/prompt-shelf/VIDEO-002.webp",
+  "image_credit": "Edriiic - Culture Connect Africa Film & Cinema Poster",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://commons.wikimedia.org/w/index.php?curid=144137129"
+ },
+ {
+  "id": "VIDEO-003",
+  "category_slug": "video",
+  "category_name": "AI Video & Cinematic Scenes",
+  "category_order": 2,
+  "sort_order": 3,
+  "title": "Slow push-in: Core concept",
+  "subcategory": "Slow push-in",
+  "prompt": "Create a [5–10 second] cinematic video featuring a translucent glass object inside a retro-futurist interior. Use slow camera push with subtle parallax; camera direction: three-quarter angle with controlled motion and clear visual continuity. Color grade: warm amber and cream. Make the opening frame instantly readable, the movement purposeful, and the ending visually resolved. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "slow-push-in",
+   "video",
+   "slow-camera-push-with-subtle-parallax"
+  ],
+  "tools": [
+   "Kling",
+   "Runway",
+   "Sora",
+   "Veo"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Video",
+  "image_url": "/prompt-shelf/VIDEO-003.webp",
+  "image_credit": "glen edelson - BOLEX B8 MOVIE CAMERA 8mm",
+  "image_license": "by 2.0",
+  "image_source_url": "https://www.flickr.com/photos/25217744@N06/5343974701"
+ },
+ {
+  "id": "VIDEO-004",
+  "category_slug": "video",
+  "category_name": "AI Video & Cinematic Scenes",
+  "category_order": 2,
+  "sort_order": 4,
+  "title": "Aerial establishing shot: Core concept",
+  "subcategory": "Aerial establishing shot",
+  "prompt": "Create a [5–10 second] cinematic video featuring a futuristic electric vehicle in a warm desert environment. Use drifting aerial movement and layered depth; camera direction: low-angle composition with controlled motion and clear visual continuity. Color grade: monochrome graphite. Make the opening frame instantly readable, the movement purposeful, and the ending visually resolved. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "aerial-establishing-shot",
+   "video",
+   "drifting-aerial-movement-and-layered-depth"
+  ],
+  "tools": [
+   "Kling",
+   "Runway",
+   "Sora",
+   "Veo"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Video",
+  "image_url": "/prompt-shelf/VIDEO-004.webp",
+  "image_credit": "Artem Beliaikin - Drone view of rice plantation on bali island with path to walk around and palms.",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/157635012@N07/46229046541"
+ },
+ {
+  "id": "VIDEO-005",
+  "category_slug": "video",
+  "category_name": "AI Video & Cinematic Scenes",
+  "category_order": 2,
+  "sort_order": 5,
+  "title": "One-take sequence: Core concept",
+  "subcategory": "One-take sequence",
+  "prompt": "Create a [5–10 second] cinematic video featuring a street musician in an icy blue architectural space. Use continuous camera path with no visible cut; camera direction: overhead composition with controlled motion and clear visual continuity. Color grade: pastel mint and lavender. Make the opening frame instantly readable, the movement purposeful, and the ending visually resolved. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "one-take-sequence",
+   "video",
+   "continuous-camera-path-with-no-visible-cut"
+  ],
+  "tools": [
+   "Kling",
+   "Runway",
+   "Sora",
+   "Veo"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Video",
+  "image_url": "/prompt-shelf/VIDEO-005.webp",
+  "image_credit": "Alan Stanton - Now you see it - Endymion Road zebra crossing",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/53921762@N00/10815855825"
+ },
+ {
+  "id": "PRODUCT-001",
+  "category_slug": "product",
+  "category_name": "Product Photography & Advertising",
+  "category_order": 3,
+  "sort_order": 1,
+  "title": "Luxury cosmetics: Core concept",
+  "subcategory": "Luxury cosmetics",
+  "prompt": "Create a luxury cosmetics featuring a young creative founder in a rain-soaked city at dusk. Creative direction: premium materials and refined reflections; composition: tight close-up; color palette: muted earth tones. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "luxury-cosmetics",
+   "product",
+   "premium-materials-and-refined-reflections"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Product",
+  "image_url": "/prompt-shelf/PRODUCT-001.webp",
+  "image_credit": "Beauty and Fashion - Makeup Products",
+  "image_license": "cc0",
+  "image_source_url": "https://stocksnap.io/photo/makeup-products-I8SLDUOMYC"
+ },
+ {
+  "id": "PRODUCT-002",
+  "category_slug": "product",
+  "category_name": "Product Photography & Advertising",
+  "category_order": 3,
+  "sort_order": 2,
+  "title": "Food hero: Core concept",
+  "subcategory": "Food hero",
+  "prompt": "Create a food hero featuring a ceramic perfume bottle against a deep charcoal backdrop. Creative direction: appetizing texture and natural steam; composition: wide establishing frame; color palette: electric cyan and magenta. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "food-hero",
+   "product",
+   "appetizing-texture-and-natural-steam"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Product",
+  "image_url": "/prompt-shelf/PRODUCT-002.webp",
+  "image_credit": "Artem Beliaikin - Woman taking photo of bread and wine on her smartphone in restaurant.",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/157635012@N07/31299887987"
+ },
+ {
+  "id": "PRODUCT-003",
+  "category_slug": "product",
+  "category_name": "Product Photography & Advertising",
+  "category_order": 3,
+  "sort_order": 3,
+  "title": "Tech gadget: Core concept",
+  "subcategory": "Tech gadget",
+  "prompt": "Create a tech gadget featuring a translucent glass object inside a retro-futurist interior. Creative direction: precise industrial design and realistic materials; composition: three-quarter angle; color palette: warm amber and cream. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "tech-gadget",
+   "product",
+   "precise-industrial-design-and-realistic-materials"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Product",
+  "image_url": "/prompt-shelf/PRODUCT-003.webp",
+  "image_credit": "freestocks.org - MacBook and iPhone",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/135396164@N05/30582914536"
+ },
+ {
+  "id": "PRODUCT-004",
+  "category_slug": "product",
+  "category_name": "Product Photography & Advertising",
+  "category_order": 3,
+  "sort_order": 4,
+  "title": "Drink campaign: Core concept",
+  "subcategory": "Drink campaign",
+  "prompt": "Create a drink campaign featuring a futuristic electric vehicle in a warm desert environment. Creative direction: condensation, liquid motion and glass highlights; composition: low-angle composition; color palette: monochrome graphite. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "drink-campaign",
+   "product",
+   "condensation"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Product",
+  "image_url": "/prompt-shelf/PRODUCT-004.webp",
+  "image_credit": "Artem Beliaikin - stocks-1084",
+  "image_license": "cc0",
+  "image_source_url": "https://www.flickr.com/photos/157635012@N07/28164605967"
+ },
+ {
+  "id": "PRODUCT-005",
+  "category_slug": "product",
+  "category_name": "Product Photography & Advertising",
+  "category_order": 3,
+  "sort_order": 5,
+  "title": "Packaging mockup: Core concept",
+  "subcategory": "Packaging mockup",
+  "prompt": "Create a packaging mockup featuring a street musician in an icy blue architectural space. Creative direction: brand hierarchy, material realism and clean mockup; composition: overhead composition; color palette: pastel mint and lavender. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "packaging-mockup",
+   "product",
+   "brand-hierarchy"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Product",
+  "image_url": "/prompt-shelf/PRODUCT-005.webp",
+  "image_credit": "juedi120 - Box of cardboard",
+  "image_license": "pdm",
+  "image_source_url": "https://www.flickr.com/photos/142795635@N08/28166452405"
+ },
+ {
+  "id": "BUSINESS-001",
+  "category_slug": "business",
+  "category_name": "Business, Marketing & Strategy",
+  "category_order": 4,
+  "sort_order": 1,
+  "title": "Startup validation: Core concept",
+  "subcategory": "Startup validation",
+  "prompt": "Act as an experienced strategist. Create a practical startup validation for [BUSINESS/IDEA] serving [TARGET CUSTOMER] in [MARKET]. Focus on test the problem and willingness to pay before building. Include clear assumptions, evidence versus estimates, actionable steps, owners, measurable KPIs, budget considerations, risks, and validation checkpoints. Tailor the output to a bootstrapped startup and avoid generic advice.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "startup-validation",
+   "business",
+   "test-the-problem-and-willingness-to-pay-before-building"
+  ],
+  "tools": [
+   "ChatGPT",
+   "Claude",
+   "Gemini"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Business",
+  "image_url": "/prompt-shelf/BUSINESS-001.webp",
+  "image_credit": "goelshivi - 42-15181265",
+  "image_license": "pdm",
+  "image_source_url": "https://www.flickr.com/photos/135055082@N03/20939720692"
+ },
+ {
+  "id": "BUSINESS-002",
+  "category_slug": "business",
+  "category_name": "Business, Marketing & Strategy",
+  "category_order": 4,
+  "sort_order": 2,
+  "title": "Market research: Core concept",
+  "subcategory": "Market research",
+  "prompt": "Act as an experienced strategist. Create a practical market research for [BUSINESS/IDEA] serving [TARGET CUSTOMER] in [MARKET]. Focus on map customer segments, demand signals and evidence gaps. Include clear assumptions, evidence versus estimates, actionable steps, owners, measurable KPIs, budget considerations, risks, and validation checkpoints. Tailor the output to a bootstrapped startup and avoid generic advice.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "market-research",
+   "business",
+   "map-customer-segments"
+  ],
+  "tools": [
+   "ChatGPT",
+   "Claude",
+   "Gemini"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Business",
+  "image_url": "/prompt-shelf/BUSINESS-002.webp",
+  "image_credit": "Negative Space - Analytics Charts",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://stocksnap.io/photo/analytics-charts-JVSII4KCCK"
+ },
+ {
+  "id": "BUSINESS-003",
+  "category_slug": "business",
+  "category_name": "Business, Marketing & Strategy",
+  "category_order": 4,
+  "sort_order": 3,
+  "title": "Competitor analysis: Core concept",
+  "subcategory": "Competitor analysis",
+  "prompt": "Act as an experienced strategist. Create a practical competitor analysis for [BUSINESS/IDEA] serving [TARGET CUSTOMER] in [MARKET]. Focus on compare alternatives, strengths, weaknesses and differentiation. Include clear assumptions, evidence versus estimates, actionable steps, owners, measurable KPIs, budget considerations, risks, and validation checkpoints. Tailor the output to a bootstrapped startup and avoid generic advice.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "competitor-analysis",
+   "business",
+   "compare-alternatives"
+  ],
+  "tools": [
+   "ChatGPT",
+   "Claude",
+   "Gemini"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Business",
+  "image_url": "/prompt-shelf/BUSINESS-003.webp",
+  "image_credit": "Matt Bango - Chess Game",
+  "image_license": "cc0",
+  "image_source_url": "https://stocksnap.io/photo/chess-game-5HTLNIG9O5"
+ },
+ {
+  "id": "BUSINESS-004",
+  "category_slug": "business",
+  "category_name": "Business, Marketing & Strategy",
+  "category_order": 4,
+  "sort_order": 4,
+  "title": "Brand positioning: Core concept",
+  "subcategory": "Brand positioning",
+  "prompt": "Act as an experienced strategist. Create a practical brand positioning for [BUSINESS/IDEA] serving [TARGET CUSTOMER] in [MARKET]. Focus on define audience, promise, tone and defensible positioning. Include clear assumptions, evidence versus estimates, actionable steps, owners, measurable KPIs, budget considerations, risks, and validation checkpoints. Tailor the output to a bootstrapped startup and avoid generic advice.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "brand-positioning",
+   "business",
+   "define-audience"
+  ],
+  "tools": [
+   "ChatGPT",
+   "Claude",
+   "Gemini"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Business",
+  "image_url": "/prompt-shelf/BUSINESS-004.webp",
+  "image_credit": "room122 - Clothing Brand Logo",
+  "image_license": "by 2.0",
+  "image_source_url": "https://www.flickr.com/photos/23121256@N06/4787829980"
+ },
+ {
+  "id": "BUSINESS-005",
+  "category_slug": "business",
+  "category_name": "Business, Marketing & Strategy",
+  "category_order": 4,
+  "sort_order": 5,
+  "title": "Launch plan: Core concept",
+  "subcategory": "Launch plan",
+  "prompt": "Act as an experienced strategist. Create a practical launch plan for [BUSINESS/IDEA] serving [TARGET CUSTOMER] in [MARKET]. Focus on sequence launch actions into phases with owners and KPIs. Include clear assumptions, evidence versus estimates, actionable steps, owners, measurable KPIs, budget considerations, risks, and validation checkpoints. Tailor the output to a bootstrapped startup and avoid generic advice.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "launch-plan",
+   "business",
+   "sequence-launch-actions-into-phases-with-owners-and-kpis"
+  ],
+  "tools": [
+   "ChatGPT",
+   "Claude",
+   "Gemini"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Business",
+  "image_url": "/prompt-shelf/BUSINESS-005.webp",
+  "image_credit": "NASA Goddard Photo and Video - Sounding Rocket Launches Successfully from Alaska",
+  "image_license": "by 2.0",
+  "image_source_url": "https://www.flickr.com/photos/24662369@N07/16389062375"
+ },
+ {
+  "id": "MOTION-001",
+  "category_slug": "motion",
+  "category_name": "Motion Graphics & Animation",
+  "category_order": 5,
+  "sort_order": 1,
+  "title": "Kinetic typography: Core concept",
+  "subcategory": "Kinetic typography",
+  "prompt": "Design a motion graphic centered on a young creative founder in a rain-soaked city at dusk. Use rhythmic word movement with precise easing and pauses; composition: tight close-up; palette: muted earth tones. Animate with deliberate easing, clear timing, coherent dimensionality and a memorable visual payoff. Keep the concept legible and avoid chaotic motion. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "kinetic-typography",
+   "motion",
+   "rhythmic-word-movement-with-precise-easing-and-pauses"
+  ],
+  "tools": [
+   "After Effects",
+   "Blender",
+   "Runway"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Motion",
+  "image_url": "/prompt-shelf/MOTION-001.webp",
+  "image_credit": "Lauren Manning - Scaled Typography",
+  "image_license": "by 2.0",
+  "image_source_url": "https://www.flickr.com/photos/28541331@N00/5659510216"
+ },
+ {
+  "id": "MOTION-002",
+  "category_slug": "motion",
+  "category_name": "Motion Graphics & Animation",
+  "category_order": 5,
+  "sort_order": 2,
+  "title": "Logo reveal: Core concept",
+  "subcategory": "Logo reveal",
+  "prompt": "Design a motion graphic centered on a ceramic perfume bottle against a deep charcoal backdrop. Use brand mark reveal while preserving geometry; composition: wide establishing frame; palette: electric cyan and magenta. Animate with deliberate easing, clear timing, coherent dimensionality and a memorable visual payoff. Keep the concept legible and avoid chaotic motion. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "logo-reveal",
+   "motion",
+   "brand-mark-reveal-while-preserving-geometry"
+  ],
+  "tools": [
+   "After Effects",
+   "Blender",
+   "Runway"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Motion",
+  "image_url": "/prompt-shelf/MOTION-002.webp",
+  "image_credit": "NASA/JPL-Caltech/ESA/CXC/STScI - Center of the Milky Way Galaxy IV – Composite.jpg",
+  "image_license": "Public domain",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Center_of_the_Milky_Way_Galaxy_IV_%E2%80%93_Composite.jpg"
+ },
+ {
+  "id": "MOTION-003",
+  "category_slug": "motion",
+  "category_name": "Motion Graphics & Animation",
+  "category_order": 5,
+  "sort_order": 3,
+  "title": "Liquid chrome type: Core concept",
+  "subcategory": "Liquid chrome type",
+  "prompt": "Design a motion graphic centered on a translucent glass object inside a retro-futurist interior. Use reflective metallic liquid surfaces and dimensional type; composition: three-quarter angle; palette: warm amber and cream. Animate with deliberate easing, clear timing, coherent dimensionality and a memorable visual payoff. Keep the concept legible and avoid chaotic motion. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "liquid-chrome-type",
+   "motion",
+   "reflective-metallic-liquid-surfaces-and-dimensional-type"
+  ],
+  "tools": [
+   "After Effects",
+   "Blender",
+   "Runway"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Motion",
+  "image_url": "/prompt-shelf/MOTION-003.webp",
+  "image_credit": "Build Tier List - Liquid Chrome",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://stocksnap.io/photo/liquid-chrome-ZK8O6RDT8X"
+ },
+ {
+  "id": "MOTION-004",
+  "category_slug": "motion",
+  "category_name": "Motion Graphics & Animation",
+  "category_order": 5,
+  "sort_order": 4,
+  "title": "Particle assembly: Core concept",
+  "subcategory": "Particle assembly",
+  "prompt": "Design a motion graphic centered on a futuristic electric vehicle in a warm desert environment. Use particles assemble into a recognizable silhouette; composition: low-angle composition; palette: monochrome graphite. Animate with deliberate easing, clear timing, coherent dimensionality and a memorable visual payoff. Keep the concept legible and avoid chaotic motion. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "particle-assembly",
+   "motion",
+   "particles-assemble-into-a-recognizable-silhouette"
+  ],
+  "tools": [
+   "After Effects",
+   "Blender",
+   "Runway"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Motion",
+  "image_url": "/prompt-shelf/MOTION-004.webp",
+  "image_credit": "NASA - Galactic Silhouettes.jpg",
+  "image_license": "Public domain",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Galactic_Silhouettes.jpg"
+ },
+ {
+  "id": "MOTION-005",
+  "category_slug": "motion",
+  "category_name": "Motion Graphics & Animation",
+  "category_order": 5,
+  "sort_order": 5,
+  "title": "Shape morph: Core concept",
+  "subcategory": "Shape morph",
+  "prompt": "Design a motion graphic centered on a street musician in an icy blue architectural space. Use smooth organic transformation between forms; composition: overhead composition; palette: pastel mint and lavender. Animate with deliberate easing, clear timing, coherent dimensionality and a memorable visual payoff. Keep the concept legible and avoid chaotic motion. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "shape-morph",
+   "motion",
+   "smooth-organic-transformation-between-forms"
+  ],
+  "tools": [
+   "After Effects",
+   "Blender",
+   "Runway"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Motion",
+  "image_url": "/prompt-shelf/MOTION-005.webp",
+  "image_credit": "Stanton Europa - EVERYTHING by Stanton Europa.png",
+  "image_license": "CC BY 2.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:EVERYTHING_by_Stanton_Europa.png"
+ },
+ {
+  "id": "LIGHTING-001",
+  "category_slug": "lighting",
+  "category_name": "Lighting, Effects & Camera Techniques",
+  "category_order": 6,
+  "sort_order": 1,
+  "title": "Volumetric beams: Core concept",
+  "subcategory": "Volumetric beams",
+  "prompt": "Create a cinematic image of a young creative founder in a rain-soaked city at dusk. Lighting setup: visible light shafts through haze with realistic scattering. Composition: tight close-up; palette: muted earth tones. Preserve realistic material response, motivated light sources, controlled highlights, shadow detail and atmospheric depth. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "volumetric-beams",
+   "lighting",
+   "visible-light-shafts-through-haze-with-realistic-scattering"
+  ],
+  "tools": [
+   "Blender",
+   "GPT Image",
+   "Midjourney"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Lighting",
+  "image_url": "/prompt-shelf/LIGHTING-001.webp",
+  "image_credit": "Nawa Photograpy - Walking The Park The Morning And Ray Light (132680791).jpeg",
+  "image_license": "CC BY 3.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Walking_The_Park_The_Morning_And_Ray_Light_(132680791).jpeg"
+ },
+ {
+  "id": "LIGHTING-002",
+  "category_slug": "lighting",
+  "category_name": "Lighting, Effects & Camera Techniques",
+  "category_order": 6,
+  "sort_order": 2,
+  "title": "Neon night: Core concept",
+  "subcategory": "Neon night",
+  "prompt": "Create a cinematic image of a ceramic perfume bottle against a deep charcoal backdrop. Lighting setup: motivated colored light, wet reflections and controlled contrast. Composition: wide establishing frame; palette: electric cyan and magenta. Preserve realistic material response, motivated light sources, controlled highlights, shadow detail and atmospheric depth. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "neon-night",
+   "lighting",
+   "motivated-colored-light"
+  ],
+  "tools": [
+   "Blender",
+   "GPT Image",
+   "Midjourney"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Lighting",
+  "image_url": "/prompt-shelf/LIGHTING-002.webp",
+  "image_credit": "Basile Morin - Buildings with colorful neon street signs at blue hour, Shinjuku, Tokyo.jpg",
+  "image_license": "CC BY-SA 4.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Buildings_with_colorful_neon_street_signs_at_blue_hour,_Shinjuku,_Tokyo.jpg"
+ },
+ {
+  "id": "LIGHTING-003",
+  "category_slug": "lighting",
+  "category_name": "Lighting, Effects & Camera Techniques",
+  "category_order": 6,
+  "sort_order": 3,
+  "title": "Rim light: Core concept",
+  "subcategory": "Rim light",
+  "prompt": "Create a cinematic image of a translucent glass object inside a retro-futurist interior. Lighting setup: edge separation with detail retained in shadows. Composition: three-quarter angle; palette: warm amber and cream. Preserve realistic material response, motivated light sources, controlled highlights, shadow detail and atmospheric depth. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "rim-light",
+   "lighting",
+   "edge-separation-with-detail-retained-in-shadows"
+  ],
+  "tools": [
+   "Blender",
+   "GPT Image",
+   "Midjourney"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Lighting",
+  "image_url": "/prompt-shelf/LIGHTING-003.webp",
+  "image_credit": "gabrielmtzcarrillo - Tree + Rim Light Shader",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://www.flickr.com/photos/157834880@N04/31776704497"
+ },
+ {
+  "id": "LIGHTING-004",
+  "category_slug": "lighting",
+  "category_name": "Lighting, Effects & Camera Techniques",
+  "category_order": 6,
+  "sort_order": 4,
+  "title": "Softbox portrait: Core concept",
+  "subcategory": "Softbox portrait",
+  "prompt": "Create a cinematic image of a futuristic electric vehicle in a warm desert environment. Lighting setup: large diffused key, gentle fill and soft shadow falloff. Composition: low-angle composition; palette: monochrome graphite. Preserve realistic material response, motivated light sources, controlled highlights, shadow detail and atmospheric depth. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "softbox-portrait",
+   "lighting",
+   "large-diffused-key"
+  ],
+  "tools": [
+   "Blender",
+   "GPT Image",
+   "Midjourney"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Lighting",
+  "image_url": "/prompt-shelf/LIGHTING-004.webp",
+  "image_credit": "Jay DeFehr - Juliet in the studio - Flickr - Jay DeFehr.jpg",
+  "image_license": "CC BY-SA 2.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Juliet_in_the_studio_-_Flickr_-_Jay_DeFehr.jpg"
+ },
+ {
+  "id": "LIGHTING-005",
+  "category_slug": "lighting",
+  "category_name": "Lighting, Effects & Camera Techniques",
+  "category_order": 6,
+  "sort_order": 5,
+  "title": "Golden hour: Core concept",
+  "subcategory": "Golden hour",
+  "prompt": "Create a cinematic image of a street musician in an icy blue architectural space. Lighting setup: warm low-angle light, long shadows and natural highlights. Composition: overhead composition; palette: pastel mint and lavender. Preserve realistic material response, motivated light sources, controlled highlights, shadow detail and atmospheric depth. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "golden-hour",
+   "lighting",
+   "warm-low-angle-light"
+  ],
+  "tools": [
+   "Blender",
+   "GPT Image",
+   "Midjourney"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Lighting",
+  "image_url": "/prompt-shelf/LIGHTING-005.webp",
+  "image_credit": "Giles Laurent - 092 Wild Mute swan in flight at Lake Geneva during golden hour of sunset Photo b",
+  "image_license": "CC BY-SA 4.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:092_Wild_Mute_swan_in_flight_at_Lake_Geneva_during_golden_hour_of_sunset_Photo_by_Giles_Laurent.jpg"
+ },
+ {
+  "id": "ART-001",
+  "category_slug": "art",
+  "category_name": "Digital Art, 3D & Environments",
+  "category_order": 7,
+  "sort_order": 1,
+  "title": "Surreal architecture: Core concept",
+  "subcategory": "Surreal architecture",
+  "prompt": "Create a surreal architecture featuring a young creative founder in a rain-soaked city at dusk. Creative direction: impossible spatial logic with photographic materials; composition: tight close-up; color palette: muted earth tones. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "surreal-architecture",
+   "art",
+   "impossible-spatial-logic-with-photographic-materials"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "Art & 3D",
+  "image_url": "/prompt-shelf/ART-001.webp",
+  "image_credit": "Chris Woodrich - Soup Surreal, Stratford, Ontario, 2025-08-04.jpg",
+  "image_license": "CC BY-SA 4.0",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Soup_Surreal,_Stratford,_Ontario,_2025-08-04.jpg"
+ },
+ {
+  "id": "ART-002",
+  "category_slug": "art",
+  "category_name": "Digital Art, 3D & Environments",
+  "category_order": 7,
+  "sort_order": 2,
+  "title": "Fantasy environment: Core concept",
+  "subcategory": "Fantasy environment",
+  "prompt": "Create a fantasy environment featuring a ceramic perfume bottle against a deep charcoal backdrop. Creative direction: environment storytelling and atmospheric perspective; composition: wide establishing frame; color palette: electric cyan and magenta. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "fantasy-environment",
+   "art",
+   "environment-storytelling-and-atmospheric-perspective"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "Art & 3D",
+  "image_url": "/prompt-shelf/ART-002.webp",
+  "image_credit": "anonymous - Flemish School - A Capriccio Landscape of Rocks and Fir Trees - 1401230 - Nation",
+  "image_license": "Public domain",
+  "image_source_url": "https://commons.wikimedia.org/wiki/File:Flemish_School_-_A_Capriccio_Landscape_of_Rocks_and_Fir_Trees_-_1401230_-_National_Trust.jpg"
+ },
+ {
+  "id": "ART-003",
+  "category_slug": "art",
+  "category_name": "Digital Art, 3D & Environments",
+  "category_order": 7,
+  "sort_order": 3,
+  "title": "Isometric miniature: Core concept",
+  "subcategory": "Isometric miniature",
+  "prompt": "Create a isometric miniature featuring a translucent glass object inside a retro-futurist interior. Creative direction: tiny diorama, crisp isometric geometry and tactile detail; composition: three-quarter angle; color palette: warm amber and cream. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "isometric-miniature",
+   "art",
+   "tiny-diorama"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "Art & 3D",
+  "image_url": "/prompt-shelf/ART-003.webp",
+  "image_credit": "Burnt Pineapple Productions - 0001",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://www.flickr.com/photos/51686021@N07/28897426028"
+ },
+ {
+  "id": "ART-004",
+  "category_slug": "art",
+  "category_name": "Digital Art, 3D & Environments",
+  "category_order": 7,
+  "sort_order": 4,
+  "title": "Clay character: Core concept",
+  "subcategory": "Clay character",
+  "prompt": "Create a clay character featuring a futuristic electric vehicle in a warm desert environment. Creative direction: handmade sculpting marks and soft studio illumination; composition: low-angle composition; color palette: monochrome graphite. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "clay-character",
+   "art",
+   "handmade-sculpting-marks-and-soft-studio-illumination"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "Art & 3D",
+  "image_url": "/prompt-shelf/ART-004.webp",
+  "image_credit": "lisby1 - Female Clay Figures, 5,600-5,200 BC, British Museum, London, April 2014",
+  "image_license": "pdm 1.0",
+  "image_source_url": "https://www.flickr.com/photos/60861613@N00/14007960217"
+ },
+ {
+  "id": "ART-005",
+  "category_slug": "art",
+  "category_name": "Digital Art, 3D & Environments",
+  "category_order": 7,
+  "sort_order": 5,
+  "title": "Retro futurism: Core concept",
+  "subcategory": "Retro futurism",
+  "prompt": "Create a retro futurism featuring a street musician in an icy blue architectural space. Creative direction: nostalgic future design, geometric forms and limited palette; composition: overhead composition; color palette: pastel mint and lavender. Add realistic texture, intentional visual hierarchy, coherent details and polished art direction without making it look generic. Format: 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "retro-futurism",
+   "art",
+   "nostalgic-future-design"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "Art & 3D",
+  "image_url": "/prompt-shelf/ART-005.webp",
+  "image_credit": "뉴스인스타 (News In Star) - 180718 트리플H 'REtro Futurism' 쇼케이스 현아X후이X이던 포토타임 직캠 02",
+  "image_license": "by 3.0",
+  "image_source_url": "https://commons.wikimedia.org/w/index.php?curid=70993074"
+ },
+ {
+  "id": "DESIGN-001",
+  "category_slug": "design",
+  "category_name": "UI/UX, Websites & Design",
+  "category_order": 8,
+  "sort_order": 1,
+  "title": "Landing page: Core concept",
+  "subcategory": "Landing page",
+  "prompt": "Design a [digital product/brand experience] for [AUDIENCE] featuring landing page. Direction: clear proposition, CTA, proof and responsive section hierarchy; visual palette: muted earth tones; layout focus: tight close-up. Prioritize clarity, accessible contrast, coherent components, hierarchy and realistic content. Provide a polished, responsive concept in 4:5 portrait.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "landing-page",
+   "design",
+   "clear-proposition"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "4:5 portrait",
+  "is_new": true,
+  "short_name": "UI/UX",
+  "image_url": "/prompt-shelf/DESIGN-001.webp",
+  "image_credit": "Gustavo da Cunha Pimenta - ActionHead Studios Ltd. | Website Design, SEO, Flash Development",
+  "image_license": "by-sa 2.0",
+  "image_source_url": "https://www.flickr.com/photos/31512354@N00/2084188445"
+ },
+ {
+  "id": "DESIGN-002",
+  "category_slug": "design",
+  "category_name": "UI/UX, Websites & Design",
+  "category_order": 8,
+  "sort_order": 2,
+  "title": "Mobile app screens: Core concept",
+  "subcategory": "Mobile app screens",
+  "prompt": "Design a [digital product/brand experience] for [AUDIENCE] featuring mobile app screens. Direction: consistent screens, navigation and accessible touch targets; visual palette: electric cyan and magenta; layout focus: wide establishing frame. Prioritize clarity, accessible contrast, coherent components, hierarchy and realistic content. Provide a polished, responsive concept in 9:16 vertical.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "mobile-app-screens",
+   "design",
+   "consistent-screens"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "9:16 vertical",
+  "is_new": true,
+  "short_name": "UI/UX",
+  "image_url": "/prompt-shelf/DESIGN-002.webp",
+  "image_credit": "lab604 - Jelen pivo - Sobriety Test Mobile App",
+  "image_license": "by-sa 2.0",
+  "image_source_url": "https://www.flickr.com/photos/73803561@N00/9487728188"
+ },
+ {
+  "id": "DESIGN-003",
+  "category_slug": "design",
+  "category_name": "UI/UX, Websites & Design",
+  "category_order": 8,
+  "sort_order": 3,
+  "title": "Dashboard: Core concept",
+  "subcategory": "Dashboard",
+  "prompt": "Design a [digital product/brand experience] for [AUDIENCE] featuring dashboard. Direction: decision-focused KPIs, charts, filters and data hierarchy; visual palette: warm amber and cream; layout focus: three-quarter angle. Prioritize clarity, accessible contrast, coherent components, hierarchy and realistic content. Provide a polished, responsive concept in 16:9 widescreen.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "dashboard",
+   "design",
+   "decision-focused-kpis"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "16:9 widescreen",
+  "is_new": true,
+  "short_name": "UI/UX",
+  "image_url": "/prompt-shelf/DESIGN-003.webp",
+  "image_credit": "☺ Lee J Haywood - Peugeot 207 dashboard",
+  "image_license": "by-sa 2.0",
+  "image_source_url": "https://www.flickr.com/photos/45034206@N06/4231603362"
+ },
+ {
+  "id": "DESIGN-004",
+  "category_slug": "design",
+  "category_name": "UI/UX, Websites & Design",
+  "category_order": 8,
+  "sort_order": 4,
+  "title": "Design system: Core concept",
+  "subcategory": "Design system",
+  "prompt": "Design a [digital product/brand experience] for [AUDIENCE] featuring design system. Direction: tokens, typography, components, spacing and states; visual palette: monochrome graphite; layout focus: low-angle composition. Prioritize clarity, accessible contrast, coherent components, hierarchy and realistic content. Provide a polished, responsive concept in 1:1 square.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "design-system",
+   "design",
+   "tokens"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "1:1 square",
+  "is_new": true,
+  "short_name": "UI/UX",
+  "image_url": "/prompt-shelf/DESIGN-004.webp",
+  "image_credit": "Inha Leex Hale - design systems of reward",
+  "image_license": "by 2.0",
+  "image_source_url": "https://www.flickr.com/photos/46835425@N00/5102705993"
+ },
+ {
+  "id": "DESIGN-005",
+  "category_slug": "design",
+  "category_name": "UI/UX, Websites & Design",
+  "category_order": 8,
+  "sort_order": 5,
+  "title": "Editorial layout: Core concept",
+  "subcategory": "Editorial layout",
+  "prompt": "Design a [digital product/brand experience] for [AUDIENCE] featuring editorial layout. Direction: strong grid, type hierarchy and intentional whitespace; visual palette: pastel mint and lavender; layout focus: overhead composition. Prioritize clarity, accessible contrast, coherent components, hierarchy and realistic content. Provide a polished, responsive concept in 3:2 landscape.",
+  "negative_prompt": "Avoid low-resolution artifacts, accidental text, inconsistent geometry, extra limbs or objects, distorted proportions, oversaturated color and unintended style drift; adapt exclusions to the selected model.",
+  "tags": [
+   "editorial-layout",
+   "design",
+   "strong-grid"
+  ],
+  "tools": [
+   "GPT Image",
+   "Midjourney",
+   "Nano Banana"
+  ],
+  "format": "3:2 landscape",
+  "is_new": true,
+  "short_name": "UI/UX",
+  "image_url": "/prompt-shelf/DESIGN-005.webp",
+  "image_credit": "Ross Sokolovski - Magazine Layout",
+  "image_license": "cc0 1.0",
+  "image_source_url": "https://stocksnap.io/photo/magazine-layout-D6I619GI0B"
+ }
+]
