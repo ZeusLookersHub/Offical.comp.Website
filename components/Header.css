@@ -17,28 +17,35 @@
 @media(max-width:359px){.signature-logo{width:113px}.site-header-row{padding-inline:9px}.site-nav{gap:0 13px}.site-ai-button{font-size:8px;padding-inline:8px}.site-language button{min-width:25px}}
 @media(prefers-reduced-motion:reduce){.site-header *{transition:none!important}}
 
-/* Approved flat navigation is limited to the AI experience; the signature logo is unchanged. */
+/* Approved flat navigation (slim bar), used on every page; the signature logo is unchanged. */
 .site-menu-toggle{display:none}
-.lookers-ai-shell .site-header{padding:6px 28px;background:#06101ae0;flex:none;border-bottom:1px solid #ffffff08}
-.lookers-ai-shell .site-header-row{border:0;border-radius:0;box-shadow:none;background:transparent;max-width:1240px;min-height:64px;padding:0;gap:24px}
-.lookers-ai-shell .signature-logo{width:155px;height:54px}
-.lookers-ai-shell .site-nav a{font-size:11px;font-weight:500;text-transform:none;letter-spacing:.02em;color:#b0b4bb}
-.lookers-ai-shell .site-nav a:hover{color:#e8d4a4}
+.site-header.site-header--slim{padding:6px 28px;background:#06101ae0;flex:none;border-bottom:1px solid #ffffff08}
+.site-header--slim .site-header-row{border:0;border-radius:0;box-shadow:none;background:transparent;max-width:1240px;min-height:64px;padding:0;gap:24px}
+.site-header--slim .signature-logo{width:155px;height:54px}
+.site-header--slim .site-nav a{font-size:11px;font-weight:500;text-transform:none;letter-spacing:.02em;color:#b0b4bb}
+.site-header--slim .site-nav a:hover{color:#e8d4a4}
 .lookers-ai-shell .site-nav a:last-child{display:none}
-.lookers-ai-shell .site-language button{background:transparent;border-radius:0;color:#8a9099;font-size:11px;font-weight:500;min-width:30px;padding:5px}
-.lookers-ai-shell .site-language button[aria-pressed=true]{color:#e3b967}
-.lookers-ai-shell .site-language button+button{border-inline-start:1px solid #ffffff18}
-.lookers-ai-shell .site-ai-button{background:transparent;border:1px solid #c9a05b55;color:#e3b967;border-radius:999px;text-transform:none;font-size:11px;font-weight:600;padding:8px 18px;min-height:36px;letter-spacing:.02em;transition:background .15s,border-color .15s}
-.lookers-ai-shell .site-ai-button:hover{background:#c9a05b12;border-color:#e3b967}
+.site-header--slim .site-language button{background:transparent;border-radius:0;color:#8a9099;font-size:11px;font-weight:500;min-width:30px;padding:5px}
+.site-header--slim .site-language button[aria-pressed=true]{color:#e3b967}
+.site-header--slim .site-language button+button{border-inline-start:1px solid #ffffff18}
+.site-header--slim .site-ai-button{background:transparent;border:1px solid #c9a05b55;color:#e3b967;border-radius:999px;text-transform:none;font-size:11px;font-weight:600;padding:8px 18px;min-height:36px;letter-spacing:.02em;transition:background .15s,border-color .15s}
+.site-header--slim .site-ai-button:hover{background:#c9a05b12;border-color:#e3b967}
 @media(max-width:659px){
-.lookers-ai-shell .site-header{padding:4px 14px;border-bottom-color:#ffffff06}
-.lookers-ai-shell .site-header-row{display:flex;min-height:52px;gap:6px;position:relative}
-.lookers-ai-shell .signature-logo{width:130px;height:46px}
-.lookers-ai-shell .site-actions{margin-left:auto;gap:8px}
+.site-header.site-header--slim{padding:4px 14px;border-bottom-color:#ffffff06}
+.site-header--slim .site-header-row{display:flex;min-height:52px;gap:6px;position:relative}
+.site-header--slim .signature-logo{width:130px;height:46px}
+.site-header--slim .site-actions{margin-left:auto;gap:8px}
 .lookers-ai-shell .site-ai-button{display:none}
-.lookers-ai-shell .site-menu-toggle{display:block;background:transparent;border:0;color:#d2d8e0;font-size:22px;padding:4px;min-height:40px;min-width:40px}
-.lookers-ai-shell .site-nav{display:none}
-.lookers-ai-shell .site-nav.is-open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;padding:14px;background:#0d1620f8;border:1px solid #2e363f;border-radius:14px;gap:2px;z-index:60;box-shadow:0 12px 36px #000a}
-.lookers-ai-shell .site-nav.is-open a{padding:8px 14px;border-radius:8px}
-.lookers-ai-shell .site-nav.is-open a:hover{background:#ffffff08}
+.site-header--slim .site-ai-button{padding:6px 12px;min-height:32px}
+.site-header--slim .site-menu-toggle{display:block;background:transparent;border:0;color:#d2d8e0;font-size:22px;padding:4px;min-height:40px;min-width:40px}
+.site-header--slim .site-nav{display:none}
+.site-header--slim .site-nav.is-open{display:flex;position:absolute;top:100%;left:0;right:0;flex-direction:column;align-items:stretch;padding:14px;background:#0d1620f8;border:1px solid #2e363f;border-radius:14px;gap:2px;z-index:60;box-shadow:0 12px 36px #000a}
+.site-header--slim .site-nav.is-open a{padding:8px 14px;border-radius:8px}
+.site-header--slim .site-nav.is-open a:hover{background:#ffffff08}
 }
+
+/* Slim bar on every page: logo · links · language · Lookers AI (home redesign, Dec 2026). */
+.site-header--slim .site-nav a{font-size:13px}
+.site-header--slim .site-language button{font-size:12px}
+.site-header--slim .site-ai-button{font-size:12px}
+.lookers-ai-shell .site-header--slim .site-nav a{font-size:11px}
