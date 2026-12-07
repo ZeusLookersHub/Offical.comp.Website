@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { HashRouter as Router, Routes, Route } from 'react-router-dom';
 import { LanguageProvider, useLanguage } from './LanguageContext';
 import Header from './components/Header';
-import Footer from './components/Footer';
+import Footer, { WhatsAppFloat } from './components/Footer';
 import HomePage from './pages/HomePage';
 import ServicesPage from './pages/ServicesPage';
 import ProjectsPage from './pages/ProjectsPage';
@@ -51,6 +51,7 @@ const AppContent: React.FC = () => {
           </Routes>
         </main>
         <Footer />
+        {!isLoading && <WhatsAppFloat />}
       </div>
     </>
   );
