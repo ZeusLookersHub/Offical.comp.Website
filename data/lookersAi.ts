@@ -346,8 +346,8 @@ export const compileLookersPrompt = (project: ProjectDraft, lang: Lang): string 
       (file.text ? '\n  ' + (ar ? 'مقتطف مقروء: ' : 'Readable excerpt: ') + file.text.slice(0, 1200) : '')
     ));
     sections.push(ar
-      ? 'استخدم المواد المرفقة مرجعًا. لا تفترض محتواها إذا لم تتمكن من فحصها.'
-      : 'Use the attached materials as references. Do not assume their contents if you cannot inspect them.');
+      ? 'المراجع دي جزء من البريف، مش حاجة جانبية: البرومبت النهائي لازم يعكس تفاصيلها الملموسة (أسماء وأرقام وصياغة ومتطلبات) في المكان اللي تخصه، ويبني على برومبت المكتبة بدل ما يستبدله أو يلخّص الملف. لو مرجع مش متعلق بالبرومبت، تجاهله واذكر السبب في سطر واحد.'
+      : 'These references are part of the brief, not side material: the final prompt must reflect their concrete details (names, numbers, wording, requirements) wherever they apply, and build on the library prompt rather than replacing it or summarizing the file. If a reference does not bear on this prompt, ignore it and say why in one line.');
   }
 
   sections.push('', ar ? '## التسليم' : '## Deliverable',
