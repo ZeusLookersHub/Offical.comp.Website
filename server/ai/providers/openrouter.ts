@@ -1,6 +1,20 @@
 // Extracted from the actual deployed v11 source; existing behavior retained.
 import type { AIProvider, AIRequest, AIResponse } from '../types.ts';
 import { ProviderRequestError } from '../errors.ts';
+// System prompt for the prompt builder. Keep this text identical in every provider adapter.
+const SYSTEM = (language: string): string => [
+  "You are the prompt builder inside LookersHub. The input is a visitor's specification. Turn it into one production-ready prompt they can paste into the AI tool it names.",
+  "",
+  "Return JSON with exactly three string fields: title, prompt, summary.",
+  "",
+  "prompt: the single copyable prompt, in that tool's own syntax. Carry every decision the specification already made - subject, tool, aspect ratio or size, style, usage, the Preserve line, the Avoid line, and any exact in-image text. Put the hardest constraints first. Every sentence must change the output; delete any sentence that does not. Add no constraint the specification does not state. When the tool takes flags (Midjourney, Stable Diffusion), write the aspect ratio and the avoid list as its own flags, for example --ar 4:5 and --no text, logos, people. Copy every number, ratio and name exactly as the specification writes it; never reformat or guess it. Use MUST and NEVER for hard constraints the tool has no syntax for. If the specification asks for a caption, put the ready-to-post caption inside the prompt block, after the prompt itself, written in the same language as the rest of the output with no words from another language.",
+  "title: the result's name, under 60 characters, without the tool's name.",
+  "summary: one sentence saying what the prompt produces and for whom.",
+  "",
+  "NEVER invent a model name, version flag, parameter, price, statistic, credential, brand, hashtag, date, year, or fact the specification does not state. If a value is missing, leave it out instead of guessing.",
+  "Write in " + language + ".",
+].join("\n");
+
 export class OpenRouterAdapter implements AIProvider {
   readonly id = "openrouter";
 
@@ -28,7 +42,7 @@ export class OpenRouterAdapter implements AIProvider {
           messages: [
             {
               role: "system",
-              content: "Return a JSON object with string fields title, prompt, summary. Write in " + language + ". Preserve user intent. Do not invent unspecified facts.",
+              content: SYSTEM(language),
             },
             { role: "user", content: request.input },
           ],
