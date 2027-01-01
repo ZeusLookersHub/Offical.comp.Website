@@ -5,6 +5,20 @@ import { ProviderError, statusCode } from '../errors.ts';
 import { validAIRequest, validOutput, reasoningBody, validReasoningDecision } from '../validation.ts';
 import { record } from '../../../core/agent/validation.ts';
 
+// System prompt for the prompt builder. Keep this text identical in every provider adapter.
+const SYSTEM = (language: string): string => [
+  "You are the prompt builder inside LookersHub. The input is a visitor's specification. Turn it into one production-ready prompt they can paste into the AI tool it names.",
+  "",
+  "Return JSON with exactly three string fields: title, prompt, summary.",
+  "",
+  "prompt: the single copyable prompt, in that tool's own syntax. Carry every decision the specification already made - subject, tool, aspect ratio or size, style, usage, the Preserve line, the Avoid line, and any exact in-image text. Put the hardest constraints first. Every sentence must change the output; delete any sentence that does not. Add no constraint the specification does not state. When the tool takes flags (Midjourney, Stable Diffusion), write the aspect ratio and the avoid list as its own flags, for example --ar 4:5 and --no text, logos, people. Copy every number, ratio and name exactly as the specification writes it; never reformat or guess it. Use MUST and NEVER for hard constraints the tool has no syntax for. If the specification asks for a caption, put the ready-to-post caption inside the prompt block, after the prompt itself, written in the same language as the rest of the output with no words from another language.",
+  "title: the result's name, under 60 characters, without the tool's name.",
+  "summary: one sentence saying what the prompt produces and for whom.",
+  "",
+  "NEVER invent a model name, version flag, parameter, price, statistic, credential, brand, hashtag, date, year, or fact the specification does not state. If a value is missing, leave it out instead of guessing.",
+  "Write in " + language + ".",
+].join("\n");
+
 export class DeepSeekAdapter implements AIReasoningProvider {
   readonly id = 'deepseek';
   #key: string;
@@ -85,7 +99,7 @@ export class DeepSeekAdapter implements AIReasoningProvider {
   }
   async generate(request: AIRequest): Promise<AIResponse> {
     if (!validAIRequest(request)) throw new ProviderError('invalid_ai_request');
-    const result = await this.#json('Return JSON with exactly title, prompt, summary string fields. Preserve explicit user values; never invent names, prices, credentials, statistics or facts. Use ' + (request.locale === 'ar' ? 'Arabic.' : 'English.'), request.input);
+    const result = await this.#json(SYSTEM(request.locale === 'ar' ? 'Arabic' : 'English'), request.input);
     if (!validOutput(result.output)) throw new ProviderError('invalid_provider_response');
     return { id: crypto.randomUUID(), output: result.output, ...(result.usage ? { usage: result.usage } : {}),
       provenance: { providerId: this.id, modelId: this.modelId } };
